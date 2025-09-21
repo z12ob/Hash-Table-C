@@ -27,7 +27,7 @@ static int ht_hash(const char* s, const int a, const int m) {
     long hash = 0;
     const int len_s = strlen(s);
     for (int i = 0; i < len_s; i++) {
-        // Use manual power calculation instead of pow to avoid math library issues
+        // manual power calculation instead of pow
         long power = 1;
         for (int j = 0; j < len_s - (i+1); j++) {
             power = (power * a) % m;
@@ -68,7 +68,7 @@ static void ht_resize(ht_hash_table* ht, const int base_size) {
     ht->base_size = new_ht->base_size;
     ht->count = new_ht->count;
 
-    // To delete new_ht, we give it ht's size and items 
+    // to delete new_ht, we give it ht's size and items 
     const int tmp_size = ht->size;
     ht->size = new_ht->size;
     new_ht->size = tmp_size;

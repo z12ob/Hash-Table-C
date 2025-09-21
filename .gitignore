@@ -1,4 +1,4 @@
-# Build artifacts
+# build artifacts
 build/
 *.o
 *.exe
@@ -7,7 +7,7 @@ build/
 *.so
 *.dylib
 
-# Debug files
+# debug files
 *.dSYM/
 *.gdb_history
 
@@ -27,14 +27,14 @@ build/
 ehthumbs.db
 Thumbs.db
 
-# Temporary files
+# temp files
 *.tmp
 *.temp
 *.log
 
-# Compiled object files
+# compiled object files
 *.obj
 
-# Windows specific
+# windows specific
 *.pdb
 *.ilk

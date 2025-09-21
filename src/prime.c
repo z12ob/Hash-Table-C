@@ -1,8 +1,6 @@
 #include "prime.h"
 
-/*
- * Simple integer square root function to avoid math library dependency
- */
+// simple integer square root function to avoid math library dependency
 static int int_sqrt(int x) {
     if (x < 2) return x;
     int left = 1, right = x / 2 + 1;
@@ -19,10 +17,7 @@ static int int_sqrt(int x) {
     return right;
 }
 
-/*
- * Return whether x is prime or not
- *
- * Returns:
+/* return whether x is prime or not
  *   1  - prime
  *   0  - not prime
  *   -1 - undefined (i.e. x < 2)
@@ -40,9 +35,8 @@ int is_prime(const int x) {
     return 1;
 }
 
-/*
- * Return the next prime after x, or x if x is prime
- */
+// Return the next prime after x, or x if x is prime
+
 int next_prime(int x) {
     while (is_prime(x) != 1) {
         x++;
